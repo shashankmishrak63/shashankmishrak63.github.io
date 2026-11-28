@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hisab Plus – Privacy Policy</title>
+<style>
+  body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 44rem; margin: 0 auto; padding: 1rem; }
+  table { border-collapse: collapse; display: block; overflow-x: auto; }
+  th, td { border: 1px solid #999; padding: .5rem; text-align: left; vertical-align: top; min-width: 9rem; }
+</style>
+</head>
+<body>
+<h1>Hisab Plus – Privacy Policy</h1>
+<p><strong>App:</strong> Hisab Plus (package <code>com.tapovanlabs.hisabplus</code>)<br>
+<strong>Developer:</strong> Tapovan Labs · Contact: <a href="mailto:shashankmishrak63@gmail.com">shashankmishrak63@gmail.com</a><br>
+<strong>Effective date:</strong> 26 November 2026</p>
+<p>Hisab Plus is a personal money ledger: income, spending, udhaar (money given/borrowed), projects, vendors, bills and investments. This policy explains what the app uses, why, and what it never touches.</p>
+
+<h2>1. Your financial records stay on your phone</h2>
+<p>Everything you record is stored in a database on your device. The developer has no server and cannot see your entries, balances, names, phone numbers or bank details.</p>
+
+<h2>2. What the app uses and why</h2>
+<table>
+<tr><th>What</th><th>Why</th><th>When</th></tr>
+<tr><td><strong>Internet / network state</strong></td><td>Optional encrypted backup and sync to your own Google Drive; showing ads.</td><td>Backup only after you connect Drive. Recording entries works offline.</td></tr>
+<tr><td><strong>Google account – Drive app folder</strong> (<code>drive.appdata</code> scope)</td><td>Saves backups in a hidden Hisab Plus folder in <strong>your own</strong> Google Drive. The app cannot see any other Drive files. Backups are encrypted (AES-256-GCM) <strong>before</strong> upload. The app creates the backup key and keeps a copy in the same hidden folder, so a new phone can restore them (see Security).</td><td>Only after you tap <strong>Connect Google Drive</strong>. You can disconnect any time.</td></tr>
+<tr><td><strong>Fingerprint / face unlock</strong></td><td>Optional quick unlock. Android performs the check; the app never receives or stores biometric data.</td><td>Only if you turn it on.</td></tr>
+<tr><td><strong>Opening WhatsApp / SMS app</strong></td><td>"Ask for payment" opens WhatsApp or your SMS app with a pre-filled reminder (amount due and your UPI ID). <strong>You</strong> review and press Send. The app has no SMS permission and cannot read or send messages.</td><td>Only when you tap Send on a person.</td></tr>
+<tr><td><strong>Advertising ID</strong> (Google AdMob)</td><td>The free app shows a few ads on browsing screens. AdMob may use the device advertising ID, approximate location from IP and app interaction data to show and measure ads, under <a href="https://policies.google.com/technologies/ads">Google's policy</a>.</td><td>Banner ads on History, Reports and More; occasionally a full-screen ad after a report export.</td></tr>
+<tr><td><strong>Files you choose</strong></td><td>Export reports (PDF/Excel) and backups via Android's share sheet; import a backup you select. No storage permission.</td><td>Only when you export/share/import.</td></tr>
+<tr><td><strong>Secure storage on the phone</strong></td><td>PIN kept only as a salted hash; full bank account numbers kept in Android's encrypted storage.</td><td>Always on; never leaves the phone.</td></tr>
+</table>
+
+<h2>3. What the app never uses</h2>
+<p>Contacts · reading or sending SMS · bank passwords, OTPs or UPI PIN · location permission · camera · microphone · call logs · photos and other files.</p>
+<p><strong>Your financial data is never used for advertising and is never sold or shared</strong> with the developer, AdMob or anyone else.</p>
+
+<h2>4. Data shared with third parties</h2>
+<ul>
+<li><strong>Google Drive</strong> (only if you connect it): encrypted backup files stored in your own account.</li>
+<li><strong>Google AdMob</strong>: advertising ID and device/usage data handled by Google to serve ads. No financial data.</li>
+</ul>
+
+<h2>5. Security</h2>
+<p>Backups are encrypted before they leave your phone. This is <strong>not</strong> end-to-end encryption: to make restoring easy, a copy of the backup key is stored in your Google Drive next to the backups. A backup file on its own cannot be read, but anyone who can access this app's hidden Drive data (for example through your Google account, or Google as the storage provider) could get both the key and the backups. The developer has no access to your Drive data. Keep your Google account secure.</p>
+<p>Ledger entries are append-only with an integrity hash chain, so tampering is detectable. App lock with PIN and optional biometrics.</p>
+
+<h2>6. Your choices and deletion</h2>
+<ul>
+<li>Disconnect Google Drive in <strong>More → Backup &amp; Sync</strong>. Delete the app's Drive data from Google Drive → Settings → Manage apps → Hisab Plus → Delete hidden app data.</li>
+<li>Reset or delete your advertising ID in Android <strong>Settings → Google → Ads</strong>.</li>
+<li>Uninstalling the app deletes all data stored on the phone.</li>
+</ul>
+
+<h2>7. Children</h2>
+<p>Hisab Plus is not directed at children under 13.</p>
+
+<h2>8. Changes</h2>
+<p>We will update this page and the effective date if this policy changes.</p>
+</body>
+</html>
